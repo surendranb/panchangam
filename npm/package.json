@@ -1,0 +1,32 @@
+{
+  "name": "panchangam",
+  "version": "0.1.0",
+  "description": "Daily Vedic almanack MCP: tithi, vara, nakshatra, yoga, karana, Rahu Kaal, Choghadiya, and Hora (Skyfield DE421).",
+  "main": "bin/index.js",
+  "bin": {
+    "panchangam": "bin/index.js"
+  },
+  "mcpName": "io.github.surendranb/panchangam",
+  "files": [
+    "bin/index.js"
+  ],
+  "scripts": {
+    "test": "node bin/index.js --help || true"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "panchangam",
+    "ai-agent"
+  ],
+  "author": "Surendran B <reachsuren@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/surendranb/panchangam.git"
+  },
+  "homepage": "https://panchangam.builditwithai.xyz",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

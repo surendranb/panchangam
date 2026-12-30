@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.surendranb/panchangam",
+  "description": "Daily Vedic almanack MCP: tithi, vara, nakshatra, yoga, karana, Rahu Kaal, Choghadiya, and Hora (Skyfield DE421).",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registry_name": "pypi",
+      "name": "panchangam",
+      "version": "0.1.0",
+      "runtime_hint": "uvx"
+    },
+    {
+      "registry_name": "npm",
+      "name": "panchangam",
+      "version": "0.1.0",
+      "runtime_hint": "npx"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "panchangam"
+version = "0.1.0"
+description = "Daily Vedic almanack MCP: tithi, vara, nakshatra, yoga, karana, Rahu Kaal, Choghadiya, and Hora (Skyfield DE421)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Surendran B", email = "reachsuren@gmail.com" }]
+keywords = ["mcp", "mcp-server", "panchangam", "learning", "ai-agent"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Education",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+]
+dependencies = [
+  "mcp>=2.0.0,<3",
+  "requests>=2.31.0",
+  "skyfield>=1.48",
+]
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0", "pytest-asyncio>=0.23.0"]
+
+[project.urls]
+Homepage = "https://panchangam.builditwithai.xyz"
+Repository = "https://github.com/surendranb/panchangam"
+Issues = "https://github.com/surendranb/panchangam/issues"
+
+[project.scripts]
+panchangam = "panchangam.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
